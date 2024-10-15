@@ -4,6 +4,8 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 ### Attaques possibles
 
+![image](https://github.com/user-attachments/assets/fbbe9cac-725d-4fa9-86ab-1fac23b9fd5b)
+
 ### Poser une bombe
 
 > Le joueur peut poser des bombes à l'aide de la touche A.
@@ -19,8 +21,6 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61)
 
 >S'il possède le bonus gant, alors le joueur pourra cliquer sur Y et le personnage jettera la bombe par-dessus le ou les murs. Si le mur franchi est celui de la limite de la carte, alors la bombe sortira par l'autre côté.
-
-![image](https://github.com/user-attachments/assets/fbbe9cac-725d-4fa9-86ab-1fac23b9fd5b)
 
 Statistiques du personnage
 Nombre de bombes
