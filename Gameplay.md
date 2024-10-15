@@ -24,7 +24,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 ## Statistiques du personnage
 
-### Nombre de bombes
+### Nombre de [bombes]
 
 > Minimum : 1
 
