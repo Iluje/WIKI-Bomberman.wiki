@@ -26,18 +26,23 @@ Statistiques du personnage
 Nombre de bombes
 
 > Minimum : 1
+
 > Maximum : ∞
 
 Puissance des bombes (portée)
 
 > Minimum vertical : 3 cases
+
 > Minimum horizontal : 3 cases
+
 > Maximum vertical : 11 cases
+
 > Maximum horizontal : 13 cases
 
 Vitesse du joueur
 
 > Vitesse minimum : indéfinie
+
 > Vitesse maximum : ∞
 
 Voir plus :
