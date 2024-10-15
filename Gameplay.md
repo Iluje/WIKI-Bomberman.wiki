@@ -24,7 +24,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 ## Statistiques du personnage
 
-### Nombre de [bombes]
+### Nombre de [bombes](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus#bombe--point-10)
 
 > Minimum : 1
 
