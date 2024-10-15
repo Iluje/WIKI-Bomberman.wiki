@@ -22,14 +22,15 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 >S'il possède le bonus [gant](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus#gant--point-4-000), alors le joueur pourra cliquer sur Y et le personnage jettera la bombe par-dessus le ou les murs. Si le mur franchi est celui de la limite de la carte, alors la bombe sortira par l'autre côté.
 
-Statistiques du personnage
-Nombre de bombes
+## Statistiques du personnage
+
+### Nombre de bombes
 
 > Minimum : 1
 
 > Maximum : ∞
 
-Puissance des bombes (portée)
+### Puissance des bombes (portée)
 
 > Minimum vertical : 3 cases
 
@@ -39,7 +40,7 @@ Puissance des bombes (portée)
 
 > Maximum horizontal : 13 cases
 
-Vitesse du joueur
+### Vitesse du joueur
 
 > Vitesse minimum : indéfinie
 
