@@ -10,7 +10,6 @@ Super Bomberman est un jeu sorti le 28 avril 1993, réalisé par Hudson Soft et 
 
 ###  Type de jeu
 * Jeu d'action
-* Jeu de stratégie 
 * Jeu multijoueur Local
 * 2D
 * TopDown
