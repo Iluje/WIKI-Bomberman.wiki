@@ -14,7 +14,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1)
 
-> S'il possède le bonus coup de pied, alors il pourra pousser les bombes dans la direction où le personnage avance. Si la bombe touche un mur, elle explosera immédiatement.
+> S'il possède le bonus [coup de pied](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus#coup-de-pied--point-3-000), alors il pourra pousser les bombes dans la direction où le personnage avance. Si la bombe touche un mur, elle explosera immédiatement.
 
 ### Lancer une bombe
 
