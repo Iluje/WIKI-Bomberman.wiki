@@ -1,8 +1,9 @@
-# Déplacement du joueur
+### Déplacement du joueur
 
 Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement à l'aide des flèches de la manette.
 
-Attaques possibles
+### Attaques possibles
+
 Poser une bombe
 Le joueur peut poser des bombes à l'aide de la touche A.
 
