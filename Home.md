@@ -4,7 +4,7 @@
 
 ### Histoire
 
-Super Bomber man Nintendo est un jeu sortie le 28 Avril 1993 sur réaliser par  Hudson Soft et sortie sur la plateforme super Nintendo. 
+Super Bomberman Nintendo est un jeu sorti le 28 avril 1993, réalisé par Hudson Soft et sorti sur la plateforme Super Nintendo.
 
 ***
 
@@ -19,7 +19,7 @@ Super Bomber man Nintendo est un jeu sortie le 28 Avril 1993 sur réaliser par  
 
 ### But du jeu
 
-Super Bomber man est un jeu d'action ou il faut détruire des ennemies en posant des bombes sur le sol, le décors est interactif puisqu'on peut détruire des murs de la carte afin de débloquer des bonus et d'améliorer ses bombes et son personnage. Le joueur devra aller de monde en monde pour finir le jeu et avoir le plus gros score possible.
+Super Bomberman est un jeu d'action où il faut détruire des ennemis en posant des bombes sur le sol. Le décor est interactif, puisqu'on peut détruire des murs de la carte afin de débloquer des bonus et d'améliorer ses bombes et son personnage. Le joueur devra aller de monde en monde pour finir le jeu et obtenir le plus gros score possible.
 
 ***
 
