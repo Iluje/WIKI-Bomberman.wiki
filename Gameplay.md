@@ -4,7 +4,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 ### Attaques possibles
 
-Poser une bombe
+### Poser une bombe
 
 > Le joueur peut poser des bombes à l'aide de la touche A.
 
