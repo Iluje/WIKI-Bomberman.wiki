@@ -1,10 +1,10 @@
-# Super Bomberman Nintendo
+# Super Bomberman
 
 ![image](https://github.com/user-attachments/assets/6496e4f0-46be-43d3-9a72-253606f26740)
 
 ### Histoire
 
-Super Bomberman Nintendo est un jeu sorti le 28 avril 1993, réalisé par Hudson Soft et sorti sur la plateforme Super Nintendo.
+Super Bomberman est un jeu sorti le 28 avril 1993, réalisé par Hudson Soft et sorti sur la plateforme Super Nintendo.
 
 ***
 
