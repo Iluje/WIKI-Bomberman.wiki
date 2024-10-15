@@ -8,13 +8,13 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 > Le joueur peut poser des bombes à l'aide de la touche A.
 
-Pousser une bombe
+### Pousser une bombe
 
 ![image](https://github.com/user-attachments/assets/0ce314b8-53fd-4e94-b344-2bbb6fda0ea1)
 
 > S'il possède le bonus coup de pied, alors il pourra pousser les bombes dans la direction où le personnage avance. Si la bombe touche un mur, elle explosera immédiatement.
 
-Lancer une bombe
+### Lancer une bombe
 
 ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61)
 
