@@ -50,4 +50,4 @@ Voir plus :
 
 [Les bonus](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus)
 
-[Niveaux et Monde](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Niveaux-et-Monde)
+[Niveaux et Monde](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde)
