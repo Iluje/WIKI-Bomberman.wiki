@@ -48,6 +48,6 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 Voir plus :
 
-[Les bonus](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Les-bonus)
+[Les bonus](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus)
 
 [Niveaux et Monde](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Niveaux-et-Monde)
