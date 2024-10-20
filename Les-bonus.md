@@ -1,4 +1,4 @@
-## Bonus mode Battle 
+## [Bonus mode Battle](https://github.com/Iluje/WIKI-Bomberman/wiki/Mode#battle-mode) 
   
 Pour obtenir des bonus dans une partie, il suffit de détruire des éléments du décor. Chaque carte possède un nombre de bonus défini.
 
