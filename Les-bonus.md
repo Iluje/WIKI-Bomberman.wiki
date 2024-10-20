@@ -38,7 +38,7 @@ Permet au joueur de pousser toute les bombes jusqu'à la rencontre d'un obstacle
 
 Donne un malus au joueur qui lui compliquera le jeu pendant un certain moment.
 
-## Bonus mode campagne
+## [Bonus mode campagne](https://github.com/Iluje/WIKI-Bomberman/wiki/Mode#campagne)
 
 ( les bonus du mode battle sont aussi disponible en mode campagne )
 
