@@ -26,4 +26,4 @@ Super Bomberman est un jeu d'action où il faut détruire des ennemis en posant 
 
 [GamePlay](https://github.com/Iluje/WIKI-Bomberman/wiki/Gameplay)
 
-[Mode](https://github.com/PopoteProf/2DPlatformerAdela-deReturn/wiki/Mode)
+[Mode](https://github.com/Iluje/WIKI-Bomberman/wiki/Mode)
