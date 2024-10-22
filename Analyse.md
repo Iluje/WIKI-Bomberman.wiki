@@ -4,7 +4,7 @@
 
 *  Un gameplay rapide, et qui donne envie de jouer encore et encore.
 
-*  Un sentiment d'évolué en pleine partie.
+*  Un sentiment d'évoluer en pleine partie grâce au power-ups.
 
 *  Un large choix de [carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde), avec une grande variété de gameplay.
 
