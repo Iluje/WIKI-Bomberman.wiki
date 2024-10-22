@@ -12,7 +12,7 @@
 
 2. Pas de personnalisation de partie.
 
-3. pas de mode campagne à plusieurs.
+3. pas de mode [campagne] à plusieurs.
 
 ## Point à améliorer
 
