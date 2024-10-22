@@ -40,7 +40,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 > Maximum horizontal : 13 cases
 
-### [Vitesse du joueur](https://github.com/user-attachments/assets/c41cb4ea-4537-47a0-a488-83d4955ffa9e)
+### [Vitesse du joueur](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus#patin-%C3%A0-roulettes--point-400)
 
 > Vitesse minimum : indéfinie
 
