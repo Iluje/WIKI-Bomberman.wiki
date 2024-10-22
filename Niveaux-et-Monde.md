@@ -2,7 +2,7 @@
 
 Taille des cartes
 
-> Toute les carte du jeu font du 13X11 blocs soit un total de 143 bloc.
+> Toutes les cartes du jeu font 13X11 blocs, soit un total de 143 blocs.
 
 > Chaque carte ne possède pas le même nombre de blocs, ni le même nombre de bonus. Chaque carte est unique et propose un gameplay différent de la map précédente.
 
@@ -12,11 +12,11 @@ Taille des cartes
 
 Description
 
-> Juste une carte avec des brique de pierre sans pièges.
+> Juste une carte avec des briques de pierre sans pièges.
 
 > ![image](https://github.com/user-attachments/assets/51186a4c-5d9d-41c1-ad3c-1816eb2a4b7e)
 
-Nombre de bloc cassable / 80
+Nombre de blocs cassables / 80
 
 Taux de drop / 28%
 
@@ -47,7 +47,7 @@ Description
 
 > ![image](https://github.com/user-attachments/assets/7bce908b-0f7b-43d1-9e7f-f70a896e3a31)
 
-Nombre de bloc cassable / 65
+Nombre de blocs cassables / 65
 
 Taux de drop / 27%
 
@@ -75,11 +75,11 @@ Item / 18
 
 Description
 
->  Des bombes tombent aléatoirement sur la cartes durant la partie.
+>  Des bombes tombent aléatoirement sur la carte durant la partie.
 
 > ![image](https://github.com/user-attachments/assets/84224744-dcc5-4195-9a22-227e7faee659)
 
-Nombre de bloc cassable / 60
+Nombre de blocs cassables / 60
 
 Taux de drop / 31%
 
@@ -105,11 +105,11 @@ Item / 19
 
 Description
 
->  Des trampoline sont poser sur la carte, si vous passer dessus vous atterrissez dans un endroit aléatoire proche de la zone. 
+>  Des trampolines sont posés sur la carte, si vous passez dessus vous atterrissez dans un endroit aléatoire proche de la zone.
 
 > ![image](https://github.com/user-attachments/assets/77858768-c44a-4f65-a25d-59af7ccc20d9)
 
-Nombre de bloc cassable / 55
+Nombre de blocs cassables / 55
 
 Taux de drop / 34%
 
@@ -134,11 +134,11 @@ Item / 19
 
 Description
 
-> Des tapis roulant sont poser sur la carte déplacent les joueurs et les bombes.
+> Des tapis roulants sont posés sur la carte, déplaçant les joueurs et les bombes.
 
 > ![image](https://github.com/user-attachments/assets/7c4b30c1-6aa3-45ca-bf85-25d7a4c49986)
 
-Nombre de bloc cassable / 55
+Nombre de blocs cassables / 55
 
 Taux de drop / 34%
 
@@ -165,7 +165,7 @@ Description
 
 > ![image](https://github.com/user-attachments/assets/45e537be-77bf-431f-a7b3-d23c7a7f9c93)
 
-Nombre de bloc cassable / 50
+Nombre de blocs cassables / 50
 
 Taux de drop / 40%
 
@@ -187,11 +187,11 @@ Item / 20
 
 Description
 
-> Les bonus sont autour de la carte, dépêcher vous d'allez les récupérer car se sont les seul bonus de la partie.
+> Les bonus sont autour de la carte, dépêchez-vous de les récupérer car ce sont les seuls bonus de la partie.
 
 > ![image](https://github.com/user-attachments/assets/66cf118e-7511-4f56-91fc-726781916129)
 
-Nombre de bloc cassable / 28
+Nombre de blocs cassables / 28
 
 Taux de drop / 0%
 
@@ -213,11 +213,11 @@ Item / 22
 
 Description
 
-> Des fleur peuvent se mettre à manger, ne leur passer pas dessus pendant leur repas.
+> Des fleurs peuvent se mettre à manger, ne leur passez pas dessus pendant leur repas.
 
 > ![image](https://github.com/user-attachments/assets/2536f0be-3910-441d-8321-0f4b58f87831)
 
-Nombre de bloc cassable / 50
+Nombre de blocs cassables / 50
 
 Taux de drop / 42%
 
@@ -241,11 +241,11 @@ Item / 21
 
 Description
 
-> Il fait tout noir, et des spot lumineux éclaire la carte de façon aléatoir.
+> Il fait tout noir, et des spots lumineux éclairent la carte de façon aléatoire.
 
 > ![image](https://github.com/user-attachments/assets/cadd8ed2-dc31-4d51-8588-a6160f2c9174)
 
-Nombre de bloc cassable / 55
+Nombre de blocs cassables / 55
 
 Taux de drop / 45%
 
@@ -271,11 +271,11 @@ Item / 25
 
 Description
 
-> Aucun bonus trouvable dans la partie hors, les joueur on tout les bonus au maximum des le début de la partie. 
+> Aucun bonus trouvable dans la partie hors, les joueurs ont tous les bonus au maximum dès le début de la partie.
 
 > ![image](https://github.com/user-attachments/assets/17ca7985-d650-4a8d-8049-5b9a15b4a77e)
 
-Nombre de bloc cassable / 0
+Nombre de blocs cassables / 0
 
 Taux de drop / 0%
 
@@ -310,11 +310,11 @@ Item / 7
 
 Description
 
-> Aucun piège dans la carte, mais les joueur on une vitesse de niveaux maximum voir plus rapide.
+> Aucun piège dans la carte, mais les joueurs ont une vitesse de niveaux maximum voire plus rapide.
 
 > ![image](https://github.com/user-attachments/assets/0ea181ca-5ada-4b91-a5e6-ff161208f401)
 
-Nombre de bloc cassable / 80
+Nombre de blocs cassables / 80
 
 Taux de drop / 16%
 
