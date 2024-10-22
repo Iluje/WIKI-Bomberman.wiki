@@ -6,6 +6,8 @@
 
 3. Un nombre d'ennemie conséquent dans le mode histoire, avec des gameplay uniques. 
 
+
+
 ## Point faible
 
 1. Pas de choix de personnage au début de partie.
