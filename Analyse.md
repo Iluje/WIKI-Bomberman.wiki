@@ -12,7 +12,7 @@
 
 2. Pas de personnalisation de partie.
 
-3. pas de mode [campagne] à plusieurs.
+3. pas de mode [campagne](https://github.com/Iluje/WIKI-Bomberman/wiki/Mode#campagne) à plusieurs.
 
 ## Point à améliorer
 
