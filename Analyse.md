@@ -7,6 +7,8 @@
 3. Un nombre d'ennemie conséquent dans le mode histoire, avec des gameplay uniques. 
 
 
+***
+
 
 ## Point faible
 
@@ -15,6 +17,10 @@
 2. Pas de personnalisation de partie.
 
 3. pas de mode [campagne](https://github.com/Iluje/WIKI-Bomberman/wiki/Mode#campagne) à plusieurs.
+
+
+***
+
 
 ## Point à améliorer
 
