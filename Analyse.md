@@ -24,7 +24,7 @@
 
 ## Point à améliorer
 
-1.Personnaliser les paramètres de la partie comme le temps de la partie, les power-ups disponibles, la vitesse des personnages, le maximum et le minimum des power-ups...
+1. Personnaliser les paramètres de la partie comme le temps de la partie, les power-ups disponibles, la vitesse des personnages, le maximum et le minimum des power-ups...
 
 2. Pouvoir faire le mode campagne en multijoueur local ou en ligne.
 
