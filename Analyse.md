@@ -4,6 +4,8 @@
 
 *  Un gameplay rapide, et qui donne envie de jouer encore et encore.
 
+*  Un sentiment d'évolué en pleine partie.
+
 *  Un large choix de [carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde), avec une grande variété de gameplay.
 
 *  Des façons de jouer différentes à chaque nouvelle partie grâce au [choix de carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde), à la possibilité de modifier le terrain et au [power-up](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus).
