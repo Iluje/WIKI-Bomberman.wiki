@@ -30,7 +30,7 @@ Le joueur peut déplacer son personnage dans un environnement 2D horizontalement
 
 > Maximum : ∞
 
-### [Puissance des bombes](https://github.com/user-attachments/assets/ef446ac9-7825-459f-afc0-2893b2491426) (portée)
+### [Puissance des bombes](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus#flamme--point-200) (portée)
 
 > Minimum vertical : 3 cases
 
