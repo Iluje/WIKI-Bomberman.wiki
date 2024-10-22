@@ -22,6 +22,7 @@
 
 *  Pas de mode [campagne](https://github.com/Iluje/WIKI-Bomberman/wiki/Mode#campagne) à plusieurs.
 
+*  Pas de menu, ni d'interface pour expliquer les power-ups où les façon de jouer.
 
 ***
 
@@ -34,3 +35,4 @@
 
 *  Mode multijoueur en ligne.
 
+*  Menu explicatif des manière de jouer et des power-ups.
