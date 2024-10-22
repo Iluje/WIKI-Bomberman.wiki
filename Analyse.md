@@ -10,7 +10,7 @@
 
 *  Une forte re jouabilité grâce à : 
 
-1. [choix de carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde)
+1. Large [choix de carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde)
 
 2. possibilité de modifier le terrain durant la partie
  
