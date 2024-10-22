@@ -24,7 +24,7 @@ Permet au joueur d'augmenter sa vitesse de 1.
 
 > ![image](https://github.com/user-attachments/assets/e342ac93-3e53-48a4-8a66-46847e794e61)
 
-Permet au joueur de jeter toute les bombes par dessus les murs.
+Permet au joueur de jeter toute les bombes par dessus les murs (Si le mur franchi est celui de la limite de la carte, alors la bombe sortira par l'autre côté de la carte).
 
 #### Coup de pied / Point 3 000
 
