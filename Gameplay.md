@@ -1,6 +1,6 @@
 ### Début de partie
 
-Chaque joueurs apparaisse dans la partie. Chaque joueurs possèdes une bombe, un power-up de vitesse et fait 2x2 case de dégât par bombes. 
+Chaque joueurs apparaisse dans la partie. Chaque joueurs possèdes une bombe, un power-up de vitesse et fait 3x3 case de dégât par bombes. 
 
 ### Déplacement du joueur
 
