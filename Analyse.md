@@ -8,7 +8,13 @@
 
 *  Un large choix de [carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde), avec une grande variété de gameplay.
 
-*  Des façons de jouer différentes à chaque nouvelle partie grâce au [choix de carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde), à la possibilité de modifier le terrain et au [power-up](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus).
+*  Une forte re jouabilité grâce à : 
+
+1. [choix de carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde)
+
+2. possibilité de modifier le terrain durant la partie
+ 
+3. au [power-up](https://github.com/Iluje/WIKI-Bomberman/wiki/Les-bonus).
 
 *  Un nombre d'ennemie conséquent dans le mode histoire, avec des gameplay uniques. 
 
