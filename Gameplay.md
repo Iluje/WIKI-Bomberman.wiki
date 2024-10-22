@@ -1,3 +1,7 @@
+### Début de partie
+
+Chaque joueurs apparaisse dans la partie. Chaque joueurs possèdes une bombe, un power-up de vitesse et fait 2x2 case de dégât par bombes. 
+
 ### Déplacement du joueur
 
 Le joueur peut déplacer son personnage dans un environnement 2D horizontalement et verticalement à l'aide des flèches de la manette.
