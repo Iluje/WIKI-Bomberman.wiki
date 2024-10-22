@@ -1,6 +1,6 @@
 ## Point fort
 
-*  Pouvoir jouer avec ses amis sur la même partie en mode Battle ( ou pouvoir jouer contre des IA )
+*  Pouvoir jouer avec ses amis jusqu'à 4 sur la même partie en mode Battle ( ou pouvoir jouer contre des IA )
 
 *  Un gameplay rapide, et qui donne envie de jouer encore et encore.
 
