@@ -1,6 +1,6 @@
 ## Point fort
 
-1. Un large choix de carte, avec une grande variété de gameplay.
+1. Un large choix de [carte](https://github.com/Iluje/WIKI-Bomberman/wiki/Niveaux-et-Monde), avec une grande variété de gameplay.
 
 2. Des façons de jouer différente à chaque nouvelle partie grâce au choix de carte, à la destruction de la carte et on power-up.
 
