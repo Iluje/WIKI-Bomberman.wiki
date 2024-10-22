@@ -1,11 +1,24 @@
-# Point fort
+## Point fort
 
-Un large choix de carte, avec une grande variété de gameplay.
+1. Un large choix de carte, avec une grande variété de gameplay.
 
-# Point faible
+2. Des façons de jouer différente à chaque nouvelle partie grâce au choix de carte, à la destruction de la carte et on power-up.
 
+3. Un nombre d'ennemie conséquent dans le mode histoire, avec des gameplay uniques. 
 
+## Point faible
 
-# Point à améliorer
+1. Pas de choix de personnage au début de partie.
 
+2. Pas de personnalisation de partie.
+
+3. pas de mode campagne à plusieurs.
+
+## Point à améliorer
+
+1. Personnalisé les paramètre de la partie comme, le temp de la partie, les power-up disponible, vitesse des personnage, le maximum et le minimum des power-up...
+
+2. Pouvoir faire le mode campagne en multijoueur local ou en ligne.
+
+3. Mode multijoueur en ligne.
 
