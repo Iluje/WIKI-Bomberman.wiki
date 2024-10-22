@@ -36,3 +36,5 @@
 *  Mode multijoueur en ligne.
 
 *  Menu explicatif des manière de jouer et des power-ups.
+
+*  Créer ses propres carte et de les publier, afin d'avoir un choix infinie de carte.
